@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Mohamed Aden — My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" href="profile-logo.png" />
+  </head>
+  <body>
+    <div id="loader" aria-hidden="true">
+      <div class="loader-inner">
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+      </div>
+    </div>
+
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+    <header class="topbar">
+      <div class="wrap">
+        <div class="brand">Mohamed</div>
+        <nav class="nav" role="navigation" aria-label="Main">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <button id="modeToggle" class="mode-toggle" aria-label="Toggle theme">
+          🌙
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-inner wrap">
+          <div class="avatar-wrap" title="Profile">
+            <div class="avatar-border">
+              <img
+                id="profileImg"
+                src="my picture black t-shirt.png"
+                alt="My photo "
+                class="avatar"
+              />
+            </div>
+          </div>
+
+          <div class="hero-text">
+            <p class="hello">Hi, I'm</p>
+            <h1 class="name">Mohamed Aden</h1>
+            <h2 class="role">
+              I'm a <span id="typed"></span><span class="cursor">|</span>
+            </h2>
+            <p class="lead">
+              Designer • Digital Marketer • Front-end Developer — I build
+              beautiful, usable interfaces.
+            </p>
+
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#contact">Hire Me</a>
+              <a class="btn btn-outline" href="#projects">View Work</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about wrap">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-left">
+            <p class="who">Who am I?</p>
+            <p class="about-text">
+              I’m a Graphic Designer, Digital Marketer, and Front-End Developer
+              who loves creativity and technology. I enjoy making modern
+              designs, user-friendly websites, and digital marketing solutions
+              that help brands grow and stand out. My goal is to combine design
+              and technology to create real results and great experiences.
+            </p>
+            <p class="skills-title">My Skills</p>
+            <div class="skill-pills">
+              <span class="pill">Photoshop</span>
+              <span class="pill">Illustrator</span>
+              <span class="pill">HTML</span>
+              <span class="pill">CSS</span>
+              <span class="pill">JavaScript</span>
+              <span class="pill">Digital Marketing</span>
+            </div>
+          </div>
+
+          <div class="about-right">
+            <div class="card">
+              <img
+                src="my picture green t-shirt.png"
+                alt="My photo "
+                class="card-photo"
+              />
+              <div class="card-body">
+                <h3>Quick Info</h3>
+                <p>Location: Mogadishu, Somalia</p>
+                <p>Available: Freelance , Remote & onsite</p>
+                <a class="btn btn-primary" href="Mohamed Aden Cv.docx" download
+                  >Download CV</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="services wrap">
+        <h2 class="section-title">My Services</h2>
+        <div class="services-grid reveal">
+          <div class="service card-ghost">
+            <h3>Web Development</h3>
+            <p>Responsive front-end & modern UI implementations.</p>
+          </div>
+          <div class="service card-ghost">
+            <h3>Designer</h3>
+            <p>User-friendly Designs.</p>
+          </div>
+          <div class="service card-ghost">
+            <h3>Digital Marketer</h3>
+            <p>Markets products and services online.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="projects wrap">
+        <h2 class="section-title">My Projects</h2>
+
+        <div
+          class="projects-filters"
+          role="tablist"
+          aria-label="Project categories"
+        >
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="social">
+            Social Media Posters
+          </button>
+          <button class="filter-btn" data-filter="brand">
+            Full Brand Identity
+          </button>
+          <button class="filter-btn" data-filter="web">Front-end Web</button>
+        </div>
+
+        <div class="projects-grid">
+          <div class="project-item reveal" data-category="social">
+            <img src="day12-13.jpg" alt="Poster 1" />
+            <div class="project-meta"><h4>Social Poster 1</h4></div>
+          </div>
+          <div class="project-item reveal" data-category="social">
+            <img src="day 9-09.jpg" alt="Poster 2" />
+            <div class="project-meta"><h4>Social Poster 2</h4></div>
+          </div>
+          <div class="project-item reveal" data-category="social">
+            <img src="day 7 fb insha-allah-07.jpg" alt="Poster 3" />
+            <div class="project-meta"><h4>Social Poster 3</h4></div>
+          </div>
+          <div class="project-item reveal" data-category="social">
+            <img src="day 4 fb insha-allah-04.jpg" alt="Poster 4" />
+            <div class="project-meta"><h4>Social Poster 4</h4></div>
+          </div>
+          <div class="project-item reveal" data-category="social">
+            <img src="day 13-14.jpg" alt="Poster 5" />
+            <div class="project-meta"><h4>Social Poster 5</h4></div>
+          </div>
+          <div class="project-item reveal" data-category="social">
+            <img src="day 10-11.jpg" alt="Poster 6" />
+            <div class="project-meta"><h4>Social Poster 6</h4></div>
+          </div>
+
+          <div class="project-item reveal" data-category="brand">
+            <img src="taken logo afcade-01.png" alt="Logo example" />
+            <div class="project-meta">
+              <h4>Logo</h4>
+              <p>Logo I made one of our clients</p>
+            </div>
+          </div>
+          <div class="project-item reveal" data-category="brand">
+            <img src="logo.png" alt="Business Card" />
+            <div class="project-meta">
+              <h4>Logo</h4>
+              <p>Logo I made one of our clients</p>
+            </div>
+          </div>
+          <div class="project-item reveal" data-category="brand">
+            <img src="Business_Card_Mockup.jpg" alt="Brand element" />
+            <div class="project-meta">
+              <h4>Business_Card</h4>
+              <p>one of my projects</p>
+            </div>
+          </div>
+
+          <div class="project-item reveal" data-category="web">
+            <img src="Screenshot 2025-11-11 173317.png" alt="Web project 1" />
+            <div class="project-meta">
+              <h4>Ice cream Website For Dhadhan</h4>
+              <a
+                href="https://ice-cream-website-delta.vercel.app/"
+                target="_blank"
+                rel="noopener"
+                >View online</a
+              >
+            </div>
+          </div>
+          <div class="project-item reveal" data-category="web">
+            <img src="Screenshot 2025-11-11 173548.png" alt="Web project 2" />
+            <div class="project-meta">
+              <h4>Coffee website</h4>
+              <a
+                href="https://ibraahimsiidow.github.io/CA243-coffee/"
+                target="_blank"
+                rel="noopener"
+                >View online</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact wrap">
+        <h2 class="section-title">Get in Touch</h2>
+        <div class="contact-grid">
+          <div class="contact-left">
+            <h3>Let's Talk About Your Project</h3>
+            <p class="contact-lead">
+              Every project has its own story and goal. Let’s talk about your
+              project so I can understand your ideas and what you want to
+              achieve. I’m ready to help you with design, marketing, or website
+              development to make your project modern, unique, and successful.
+            </p>
+
+            <div class="contact-info">
+              <div class="info-row">
+                <div class="icon">✉️</div>
+                <div>
+                  <div class="info-title">Email</div>
+                  <div class="info-text">mohaadem50@gmail.com</div>
+                </div>
+              </div>
+
+              <div class="info-row">
+                <div class="icon">📞</div>
+                <div>
+                  <div class="info-title">Phone</div>
+                  <div class="info-text">+252619182550</div>
+                </div>
+              </div>
+
+              <div class="info-row">
+                <div class="icon">📍</div>
+                <div>
+                  <div class="info-title">Location</div>
+                  <div class="info-text">Mogadishu, Somalia</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-right">
+            <form id="contactForm" class="contact-form" novalidate>
+              <label for="name">Name</label>
+              <input placeholder="Your name" name="name" id="name" required />
+              <label for="email">Email</label>
+              <input
+                type="email"
+                placeholder="Your email"
+                name="email"
+                id="email"
+                required
+              />
+              <label for="subject">Subject</label>
+              <input
+                placeholder="Subject"
+                name="subject"
+                id="subject"
+                required
+              />
+              <label for="message">Message</label>
+              <textarea
+                placeholder="Your message"
+                name="message"
+                id="message"
+                required
+              ></textarea>
+              <div class="form-actions">
+                <button class="btn btn-primary" type="submit">
+                  Send Message
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        © <span id="year"></span> Mohamed — All rights reserved.
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
